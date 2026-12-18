@@ -21,8 +21,8 @@ class CarController extends Controller
     public function store(Request $request)
     {
         $data = $request->validate([
-            'brand' => ['required', 'string', 'max: 255'],
-            'model' => ['required', 'string', 'max: 255'],
+            'brand' => ['required', 'string', 'max:255'],
+            'model' => ['required', 'string', 'max:255'],
             'price' => ['required', 'integer', 'min:0'],
         ]);
 
